@@ -2,7 +2,7 @@
   "slug": "quic-packet-visualizer",
   "name": "QUIC Packet Visualizer",
   "kind": "tooling",
-  "description": "Visualize how a 4 KiB transaction spans frames and why retransmits matter.",
+  "description": "Static browser tool that wraps transaction resource numbers (payload bytes, accounts, compute units) in a SHA-256 hashed JSON envelope with a fixed Solana v1 transactionConfig block and a 4,096-byte meter. Despite the name it models no QUIC frames, packets or retransmits.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

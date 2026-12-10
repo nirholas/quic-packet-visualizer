@@ -1,17 +1,15 @@
 # quic-packet-visualizer
 
-> Visualize how a 4 KiB transaction spans frames and why retransmits matter.
+> Static browser tool that wraps transaction resource numbers (payload bytes, accounts, compute units) in a SHA-256 hashed JSON envelope with a fixed Solana v1 transactionConfig block and a 4,096-byte meter. Despite the name it models no QUIC frames, packets or retransmits.
 
 quic-packet-visualizer is an open-source repository by nirholas, part of the three.ws ecosystem.
 
 ## Docs
 
 - [README](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/README.md): install, usage and reference
-- [Why this exists](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/README.md#why-this-exists)
-- [Working features](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/README.md#working-features)
-- [Status](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/README.md#status)
-- [Run](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/README.md#run)
-- [Transaction v1 rules](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/README.md#transaction-v1-rules)
+- [What it does](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/README.md#what-it-does)
+- [Run locally](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/README.md#run-locally)
+- [FAQ](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/README.md#faq)
 - [License](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/README.md#license)
 - [AGENTS.md](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/AGENTS.md): guidance for coding agents
 - [Full text for LLMs](https://github.com/nirholas/quic-packet-visualizer/blob/HEAD/llms-full.txt): the README inlined
@@ -21,6 +19,6 @@ quic-packet-visualizer is an open-source repository by nirholas, part of the thr
 - [Source](https://github.com/nirholas/quic-packet-visualizer)
 - [Issues](https://github.com/nirholas/quic-packet-visualizer/issues)
 - [Discussions](https://github.com/nirholas/quic-packet-visualizer/discussions)
-- [Homepage](https://three.ws)
+- [Live tool](https://nirholas.github.io/quic-packet-visualizer/)
 - [three.ws](https://three.ws): the platform this is part of
 - [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)

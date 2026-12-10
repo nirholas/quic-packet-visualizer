@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Visualize how a 4 KiB transaction spans frames and why retransmits matter.
+Wrap transaction resource numbers (payload bytes, accounts, instructions, compute units) in a hashed JSON envelope with a fixed Solana transaction v1 `transactionConfig` block and show how it sizes against the 4,096-byte limit. It models no QUIC packets or retransmits.
 
 ## User flow
 
